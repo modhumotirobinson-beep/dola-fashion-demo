@@ -1,0 +1,7 @@
+/* Dola Fashion — global styles.
+   office-style.css / office-views.css = the approved office demo (v7) design, kept as delivered.
+   dola-angular.css = additions for the Angular build (top bar, WhatsApp button, loader, new pages). */
+@import './styles/fonts.css';
+@import './styles/office-style.css';
+@import './styles/office-views.css';
+@import './styles/dola-angular.css';
